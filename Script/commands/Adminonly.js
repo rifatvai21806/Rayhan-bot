@@ -2,7 +2,7 @@ module.exports.config = {
  name: "onlyadmin",
  version: "1.0",
  hasPermssion: 2,
- credits: "🔰𝐑𝐀𝐇𝐀𝐓 𝐈𝐒𝐋𝐀𝐌🔰",
+ credits: "🔰𝐑𝐀𝐘𝐇𝐀𝐍 𝐕𝐀𝐈🔰",
  description: "Admin only",
  commandCategory: "Admin",
  usages: "qtvonly",
